@@ -1,0 +1,399 @@
+20:01:26 - INFO - Data loading started.
+20:01:26 - INFO - Starting education analysis...
+20:01:27 - INFO - Education analysis completed.
+20:01:27 - INFO - Starting job analysis...
+20:01:29 - INFO - Job analysis completed.
+20:01:29 - INFO - Pipeline completed successfully.
+14:13:37 - INFO - Data loading started.
+14:13:37 - INFO - Data cleaning started.
+14:13:37 - INFO - Missing values per column:
+age          0
+job          0
+marital      0
+education    0
+default      0
+balance      0
+housing      0
+loan         0
+contact      0
+day          0
+month        0
+duration     0
+campaign     0
+pdays        0
+previous     0
+poutcome     0
+y            0
+dtype: int64
+14:13:37 - INFO - Data cleaning completed.
+14:13:37 - INFO - Starting education analysis...
+14:13:49 - INFO - Education analysis completed.
+14:13:49 - INFO - Starting job analysis...
+14:13:50 - INFO - Job analysis completed.
+14:13:50 - INFO - Pipeline completed successfully.
+14:16:31 - INFO - Data loading started.
+14:16:31 - INFO - Data cleaning started.
+14:16:32 - INFO - Missing values per column:
+age          0
+job          0
+marital      0
+education    0
+default      0
+balance      0
+housing      0
+loan         0
+contact      0
+day          0
+month        0
+duration     0
+campaign     0
+pdays        0
+previous     0
+poutcome     0
+y            0
+dtype: int64
+14:16:32 - INFO - Data cleaning completed.
+14:16:32 - INFO - Starting education analysis...
+14:16:34 - INFO - Education analysis completed.
+14:16:34 - INFO - Starting job analysis...
+14:16:35 - INFO - Job analysis completed.
+14:16:35 - INFO - Pipeline completed successfully.
+14:16:50 - INFO - Data loading started.
+14:16:50 - INFO - Data cleaning started.
+14:16:50 - INFO - Missing values per column:
+age          0
+job          0
+marital      0
+education    0
+default      0
+balance      0
+housing      0
+loan         0
+contact      0
+day          0
+month        0
+duration     0
+campaign     0
+pdays        0
+previous     0
+poutcome     0
+y            0
+dtype: int64
+14:16:50 - INFO - Data cleaning completed.
+14:16:50 - INFO - Starting education analysis...
+14:16:52 - INFO - Education analysis completed.
+14:16:52 - INFO - Starting job analysis...
+14:16:53 - INFO - Job analysis completed.
+14:16:53 - INFO - Pipeline completed successfully.
+14:16:53 - INFO - Cleaned data saved successfully.
+14:19:53 - INFO - Data loading started.
+14:19:53 - INFO - Data cleaning started.
+14:19:53 - INFO - Missing values per column:
+age          0
+job          0
+marital      0
+education    0
+default      0
+balance      0
+housing      0
+loan         0
+contact      0
+day          0
+month        0
+duration     0
+campaign     0
+pdays        0
+previous     0
+poutcome     0
+y            0
+dtype: int64
+14:19:53 - INFO - Data cleaning completed.
+14:19:53 - INFO - Starting education analysis...
+14:19:55 - INFO - Education vs Y p-value: 1.627e-51
+14:19:55 - INFO - Education analysis completed.
+14:19:55 - INFO - Starting job analysis...
+14:19:57 - INFO - Job vs Y p-value: 3.337e-172
+14:19:57 - INFO - Job analysis completed.
+14:19:57 - INFO - Pipeline completed successfully.
+14:19:57 - INFO - Cleaned data saved successfully.
+14:27:55 - INFO - Data loading started.
+14:27:55 - INFO - Data cleaning started.
+14:27:55 - INFO - Missing values per column:
+age          0
+job          0
+marital      0
+education    0
+default      0
+balance      0
+housing      0
+loan         0
+contact      0
+day          0
+month        0
+duration     0
+campaign     0
+pdays        0
+previous     0
+poutcome     0
+y            0
+dtype: int64
+14:27:55 - INFO - Data cleaning completed.
+14:27:55 - INFO - Starting education analysis...
+14:27:56 - INFO - Education vs Y p-value: 1.627e-51
+14:27:56 - INFO - Education analysis completed.
+14:27:56 - INFO - Starting job analysis...
+14:27:56 - INFO - Job vs Y p-value: 3.337e-172
+14:27:56 - INFO - Job analysis completed.
+14:27:56 - INFO - Pipeline completed successfully.
+14:27:56 - INFO - Cleaned data saved successfully.
+14:29:17 - INFO - Data loading started.
+14:29:17 - INFO - Data cleaning started.
+14:29:17 - INFO - Missing values per column:
+age          0
+job          0
+marital      0
+education    0
+default      0
+balance      0
+housing      0
+loan         0
+contact      0
+day          0
+month        0
+duration     0
+campaign     0
+pdays        0
+previous     0
+poutcome     0
+y            0
+dtype: int64
+14:29:17 - INFO - Data cleaning completed.
+14:29:17 - INFO - Starting education analysis...
+14:29:18 - INFO - Education vs Y p-value: 1.627e-51
+14:29:18 - INFO - Education analysis completed.
+14:29:18 - INFO - Starting job analysis...
+14:29:18 - INFO - Job vs Y p-value: 3.337e-172
+14:29:18 - INFO - Job analysis completed.
+14:29:18 - INFO - Pipeline completed successfully.
+14:29:18 - INFO - Cleaned data saved successfully.
+14:30:24 - INFO - Data loading started.
+14:30:24 - INFO - Data cleaning started.
+14:30:24 - INFO - Missing values per column:
+age          0
+job          0
+marital      0
+education    0
+default      0
+balance      0
+housing      0
+loan         0
+contact      0
+day          0
+month        0
+duration     0
+campaign     0
+pdays        0
+previous     0
+poutcome     0
+y            0
+dtype: int64
+14:30:24 - INFO - Data cleaning completed.
+14:30:24 - INFO - Starting education analysis...
+14:30:25 - INFO - Education vs Y p-value: 1.627e-51
+14:30:25 - INFO - Education analysis completed.
+14:30:25 - INFO - Starting job analysis...
+14:30:26 - INFO - Job vs Y p-value: 3.337e-172
+14:30:26 - INFO - Job analysis completed.
+14:30:26 - INFO - Pipeline completed successfully.
+14:30:26 - INFO - Cleaned data saved successfully.
+14:35:43 - INFO - Data loading started.
+14:35:43 - INFO - Data loaded successfully.
+14:35:43 - INFO - Data cleaning started.
+14:35:43 - INFO - Missing values per column:
+age          0
+job          0
+marital      0
+education    0
+default      0
+balance      0
+housing      0
+loan         0
+contact      0
+day          0
+month        0
+duration     0
+campaign     0
+pdays        0
+previous     0
+poutcome     0
+y            0
+dtype: int64
+14:35:44 - INFO - Data cleaning completed.
+14:35:44 - INFO - Starting education analysis...
+14:36:45 - INFO - Data loading started.
+14:36:45 - INFO - Data loaded successfully.
+14:36:45 - INFO - Data cleaning started.
+14:36:45 - INFO - Missing values per column:
+age          0
+job          0
+marital      0
+education    0
+default      0
+balance      0
+housing      0
+loan         0
+contact      0
+day          0
+month        0
+duration     0
+campaign     0
+pdays        0
+previous     0
+poutcome     0
+y            0
+dtype: int64
+14:36:45 - INFO - Data cleaning completed.
+14:36:45 - INFO - Starting education analysis...
+14:36:46 - INFO - Education vs Y p-value: 1.627e-51
+14:36:46 - INFO - Education analysis completed.
+14:36:46 - INFO - Starting job analysis...
+14:36:46 - INFO - Job vs Y p-value: 3.337e-172
+14:36:46 - INFO - Job analysis completed.
+14:36:47 - INFO - Cleaned data saved successfully.
+14:36:47 - INFO - Pipeline completed successfully in 1.75 seconds.
+14:47:24 - INFO - Data loading started.
+14:47:25 - INFO - Data loaded successfully.
+14:47:25 - INFO - Data cleaning started.
+14:47:25 - INFO - Missing values per column:
+age          0
+job          0
+marital      0
+education    0
+default      0
+balance      0
+housing      0
+loan         0
+contact      0
+day          0
+month        0
+duration     0
+campaign     0
+pdays        0
+previous     0
+poutcome     0
+y            0
+dtype: int64
+14:47:25 - INFO - Data cleaning completed.
+14:47:25 - INFO - Starting education analysis...
+14:47:25 - INFO - Education vs Y p-value: 1.627e-51
+14:47:25 - INFO - Education analysis completed.
+14:47:25 - INFO - Starting job analysis...
+14:47:26 - INFO - Job vs Y p-value: 3.337e-172
+14:47:26 - INFO - Job analysis completed.
+14:47:26 - INFO - Cleaned data saved successfully.
+14:47:26 - INFO - Starting education analysis...
+14:47:27 - INFO - Education vs Y p-value: 1.627e-51
+14:47:27 - INFO - Education analysis completed.
+14:47:27 - INFO - Starting job analysis...
+14:47:27 - INFO - Job vs Y p-value: 3.337e-172
+14:47:27 - INFO - Job analysis completed.
+14:47:27 - INFO - Summary report created successfully.
+14:47:27 - INFO - Pipeline completed successfully in 1.66 seconds.
+14:50:17 - INFO - Data loading started.
+14:50:17 - INFO - Data loaded successfully.
+14:50:17 - INFO - Data cleaning started.
+14:50:17 - INFO - Missing values per column:
+age          0
+job          0
+marital      0
+education    0
+default      0
+balance      0
+housing      0
+loan         0
+contact      0
+day          0
+month        0
+duration     0
+campaign     0
+pdays        0
+previous     0
+poutcome     0
+y            0
+dtype: int64
+14:50:17 - INFO - Data cleaning completed.
+14:50:17 - INFO - Starting education analysis...
+14:50:18 - INFO - Education vs Y p-value: 1.627e-51
+14:50:18 - INFO - Education analysis completed.
+14:50:18 - INFO - Starting job analysis...
+14:50:19 - INFO - Job vs Y p-value: 3.337e-172
+14:50:19 - INFO - Job analysis completed.
+14:50:19 - INFO - Cleaned data saved successfully.
+14:50:19 - INFO - Summary report created successfully.
+14:50:19 - INFO - Pipeline completed successfully in 1.61 seconds.
+14:51:47 - INFO - Data loading started.
+14:51:47 - INFO - Data loaded successfully.
+14:51:47 - INFO - Data cleaning started.
+14:51:47 - INFO - Missing values per column:
+age          0
+job          0
+marital      0
+education    0
+default      0
+balance      0
+housing      0
+loan         0
+contact      0
+day          0
+month        0
+duration     0
+campaign     0
+pdays        0
+previous     0
+poutcome     0
+y            0
+dtype: int64
+14:51:47 - INFO - Data cleaning completed.
+14:51:47 - INFO - Starting education analysis...
+14:51:47 - INFO - Education vs Y p-value: 1.627e-51
+14:51:47 - INFO - Education analysis completed.
+14:51:47 - INFO - Starting job analysis...
+14:51:48 - INFO - Job vs Y p-value: 3.337e-172
+14:51:48 - INFO - Job analysis completed.
+14:51:48 - INFO - Cleaned data saved successfully.
+14:51:48 - INFO - Summary report created successfully.
+14:51:48 - INFO - Pipeline completed successfully in 1.54 seconds.
+15:00:36 - INFO - Data loading started.
+15:00:36 - ERROR - File not found! Please check the path.
+15:01:17 - INFO - Data loading started.
+15:01:17 - INFO - Data loaded successfully.
+15:01:17 - INFO - Data cleaning started.
+15:01:17 - INFO - Missing values per column:
+age          0
+job          0
+marital      0
+education    0
+default      0
+balance      0
+housing      0
+loan         0
+contact      0
+day          0
+month        0
+duration     0
+campaign     0
+pdays        0
+previous     0
+poutcome     0
+y            0
+dtype: int64
+15:01:17 - INFO - Data cleaning completed.
+15:01:17 - INFO - Starting education analysis...
+15:01:17 - INFO - Education vs Y p-value: 1.627e-51
+15:01:17 - INFO - Education analysis completed.
+15:01:17 - INFO - Starting job analysis...
+15:01:18 - INFO - Job vs Y p-value: 3.337e-172
+15:01:18 - INFO - Job analysis completed.
+15:01:18 - INFO - Cleaned data saved successfully.
+15:01:18 - INFO - Summary report created successfully.
+15:01:18 - INFO - Pipeline completed successfully in 1.55 seconds.
